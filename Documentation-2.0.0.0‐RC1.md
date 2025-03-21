@@ -9,7 +9,6 @@ Changes to previous versions can be found in the [release notes](https://github.
 - Specifies the size of the resource to be generated to make download tests with
 - Maximum value is 100.000.000 bytes or 100MB
 - Leave empty to default to 10MB
-- RC1 limits this to 100MB
 
 ### target-endpoints
 - FHIR search expression to retrieve a list of endpoints to ping. Below is an example of getting all Endpoint resources that belong to an organization with identifier 'test.identifier.org':  
