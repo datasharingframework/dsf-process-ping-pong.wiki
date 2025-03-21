@@ -1,5 +1,5 @@
 # Documentation for ping-pong process version 2.0.0.0-RC1
-Changes to previous versions can be found in the [release notes](https://github.com/datasharingframework/dsf-process-ping-pong/releases/tag/untagged-a3338b049d47ff20629a).
+Changes to previous versions can be found in the [release notes](https://github.com/datasharingframework/dsf-process-ping-pong/releases/tag/v2.0.0.0-RC1).
 
 # Configuration
 
