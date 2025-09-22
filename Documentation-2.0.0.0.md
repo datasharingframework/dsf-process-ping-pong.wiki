@@ -30,6 +30,8 @@ Output parameters show errors encountered before sending ping messages to endpoi
 
 The status may also include error codes and messages that occured either on the sending side or the receiving side (denoted with `local` and `remote`). Some errors also include a URL where troubleshooting tips can be found. Error messages may not be visible in the HTML view of the DSF FHIR server. Switching to JSON or XML view shows the messages. This also applies to error messages from errors encountered before sending any ping messages.
 
+If any [download-resource-size-bytes](#download-resource-size-bytes) greater than `-1` was specified, the status for each endpoint will also include the network speed measured when downloading/uploading a binary resource from/to the endpoint. This information might not be visible in the HTML view of the DSF FHIR server. Switching to JSON or XML view shows the network speeds.
+
 ## Environment Variables
 
 ### DEV_DSF_BPE_PING_MAX_DOWNLOAD_SIZE_BYTES
