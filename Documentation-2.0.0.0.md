@@ -12,7 +12,7 @@ Changes to previous versions can be found in the [release notes](https://github.
 
 ### download-resource-size-bytes
 - Specifies the size of the resource to be generated to make download tests with
-- DSF 1.x has a ~400MB limitation on resource size. DSF 2.0.0-M4 is confirmed working with up to 10GB of data provided the right settings are used for all communication partners, meaning all proxies allow file uploads of 10GB, and timeouts ([DSF FHIR Server](https://dsf.dev/operations/latest/fhir/configuration.html), [BPE](https://dsf.dev/operations/latest/bpe/configuration.html) and [pong](#)) are configured in such a way that no read timeouts can occur
+- DSF 1.x has a ~400MB limitation on resource size. DSF 2.0.0-M4 is confirmed working with up to 10GB of data provided the right settings are used for all communication partners, meaning all proxies allow file uploads of 10GB, and timeouts ([DSF FHIR Server](https://dsf.dev/operations/latest/fhir/configuration.html), [BPE](https://dsf.dev/operations/latest/bpe/configuration.html) and [pong](#pong-timeout-duration)) are configured in such a way that no read timeouts can occur
 - Setting this value to `-1` disables resource generation and download, making the process function like v1.x versions of the process plugin
 - Leave empty to default to 10MB
 
