@@ -43,7 +43,7 @@ Changes to previous versions can be found in the [release notes](https://github.
 - **Property:** dev.dsf.bpe.ping.networkSpeedUnit
 - **Required:** No
 - **Processes:** dsfdev_ping, dsfdev_pong
-- **Description:** Unit to display upload and download speeds in. Eligible values are: "bps", "kbps", "Mbps", "Gbps", "Bps", "kBps", "MBps", "GBps". If left empty, the process will try to fit the network speed to appropriate units.
+- **Description:** Unit to display upload and download speeds in. Eligible values are: "bps", "kbps", "Mbps", "Gbps", "Bps", "kBps", "MBps", "GBps". If unset, the process will try to fit the network speed to appropriate units.
 
 
 ### DEV_DSF_DSF_BPE_PING_MAIL_ONPINGPROCESSFAILED
