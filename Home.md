@@ -2,6 +2,13 @@
 
 Below is a list of documentation pages for ping-pong process plugin versions:
 
+
+## 2.0.0.2
+- [Description](https://github.com/datasharingframework/dsf-process-ping-pong/wiki/2.0.0.2-Description)
+- [Configuration](https://github.com/datasharingframework/dsf-process-ping-pong/wiki/2.0.0.2-Configuration)
+- [Starting the Process](https://github.com/datasharingframework/dsf-process-ping-pong/wiki/2.0.0.2-Starting-the-Process)
+- [Plugin Results](https://github.com/datasharingframework/dsf-process-ping-pong/wiki/2.0.0.2-Plugin-Results)
+
 ## 2.0.0.1
 - [Description](https://github.com/datasharingframework/dsf-process-ping-pong/wiki/2.0.0.1-Description)
 - [Configuration](https://github.com/datasharingframework/dsf-process-ping-pong/wiki/2.0.0.1-Configuration)
